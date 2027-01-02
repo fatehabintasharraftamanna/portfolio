@@ -9,7 +9,7 @@
 | FR-03 | CV download | অন্তর্ভুক্ত CV PDF download করা যাবে। |
 | FR-04 | Contact form | নাম, email ও message নেওয়া হবে; native validation-এর পর email app-এ message তৈরি হবে। |
 | FR-05 | Social links | GitHub, LinkedIn ও coding profile-এ link থাকবে। |
-| FR-06 | Theme switching | Dark, Light ও Color-blind mode বেছে নেওয়া যাবে; পছন্দ browser-এ সংরক্ষিত হবে। |
+| FR-06 | Theme switching | Single sun/moon button দিয়ে Dark ও Light mode পাল্টানো যাবে; পছন্দ browser-এ সংরক্ষিত হবে। |
 | FR-07 | Certificate preview | Certificate image preview বড় করে দেখা ও বন্ধ করা যাবে। |
 
 ## Non-functional Requirements

@@ -27,7 +27,7 @@ Modern, premium এবং professional dark portfolio। Purple primary accent �
 | Icons | Inline SVG, decorative icons hidden from assistive technology; text labels remain visible for actions |
 | Motion | 200–700 ms transitions for hover/reveal, gentle illustration movement; disabled for `prefers-reduced-motion` |
 
-Light এবং Color-blind mode-ও রয়েছে। Text contrast, control label ও focus outline বজায় রাখতে হবে।
+Dark ও Light mode-এর compact sun/moon toggle থাকবে। Text contrast, control label ও focus outline বজায় রাখতে হবে।
 
 ## Layout and Navigation
 
@@ -52,7 +52,8 @@ Light এবং Color-blind mode-ও রয়েছে। Text contrast, control l
 - Button: text label, দৃশ্যমান focus এবং pointer/touch-এর জন্য যথেষ্ট hit area।
 - Contact form: name, email, message; required/email validation এবং status feedback। Submit করলে default email app-এ draft খুলবে; website message store করবে না।
 - Certificate preview: keyboard-operable button ও modal dialog; close control স্পষ্ট।
-- Theme toggle: Dark, Light ও Color-blind mode; preference browser-এ রাখা।
+- Theme toggle: Dark ও Light mode; icon এবং accessible label বদলাবে, preference browser-এ রাখা।
+- Skill card-এ প্রতিটি skill-এর আগে ছোট color-coded icon badge থাকবে।
 - Scroll reveal ও hover motion সূক্ষ্ম; `prefers-reduced-motion` পেলে motion বন্ধ।
 - Card, control, shadow, spacing ও typography একই tokens থেকে নেওয়া হবে।
 
@@ -65,4 +66,4 @@ Light এবং Color-blind mode-ও রয়েছে। Text contrast, control l
 
 ## Design Handoff Status
 
-বর্তমান HTML implementation-এ color tokens, responsive navigation, project/certificate sections, three display modes, contact form, CV link, skip link, focus style এবং reduced-motion behavior রাখা হয়েছে। আলাদা Figma prototype এই workspace-এ নেই।
+বর্তমান HTML implementation-এ color tokens, responsive navigation, project/certificate sections, two display modes, skill icon badges, contact form, CV link, skip link, focus style এবং reduced-motion behavior রাখা হয়েছে। আলাদা Figma prototype এই workspace-এ নেই।

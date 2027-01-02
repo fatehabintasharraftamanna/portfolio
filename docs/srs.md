@@ -20,7 +20,7 @@
 
 - Home, About, Skills, Projects, Research, Education and Training, Achievements, Certificates, Contact
 - Sticky navigation, active section marker, mobile menu, skip link
-- Dark, Light ও Color-blind mode
+- Dark/Light sun/moon theme toggle
 - Project summary ও certificate viewer
 - CV download
 - Validated email-app contact form

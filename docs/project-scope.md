@@ -17,7 +17,7 @@ Fateha Binta Sharraf Tamanna-এর জন্য একটি responsive, single
 | Certificates | certificate preview এবং সংক্ষিপ্ত তথ্য |
 | CV Download | CV PDF download link |
 | Contact | email, professional profile link এবং email-app-ভিত্তিক contact form |
-| Theme modes | Dark, Light ও Color-blind display modes |
+| Theme modes | Compact icon toggle দিয়ে Dark ও Light display modes |
 | Responsive navigation | sticky navigation, active section indicator এবং mobile menu |
 | Accessibility | skip link, keyboard focus, labels, validation feedback, reduced motion |
 | Footer | quick links, back-to-top এবং website ownership statement |
