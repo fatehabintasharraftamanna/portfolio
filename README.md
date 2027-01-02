@@ -12,6 +12,7 @@ Open [`Fateha Binta Sharraf Tamanna (1).html`](./Fateha%20Binta%20Sharraf%20Tama
 - Responsive layout and mobile navigation
 - Dark, Light, and Color-blind display modes, saved locally in the browser
 - Project summaries and certificate previews
+- Project cards unfold upward as they enter view and lift on hover or keyboard focus
 - Accessible contact form that validates fields and opens the visitor's email app; submissions are not stored by this website
 - CV download, professional profile links, skip link, visible keyboard focus, and reduced-motion support
 - Footer identifies this as the personal website of Fateha Binta Sharraf Tamanna

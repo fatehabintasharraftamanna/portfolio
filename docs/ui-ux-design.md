@@ -48,6 +48,7 @@ Light এবং Color-blind mode-ও রয়েছে। Text contrast, control l
 ## Components and Interaction
 
 - Project card: preview, title, short description, technology এবং available link।
+- Project card viewport-এ এলে নিচের edge থেকে unfold হয়ে উঠবে; pointer hover ও keyboard focus-এ card সামান্য lift হবে। Reduced-motion preference-এ transform বন্ধ থাকবে।
 - Button: text label, দৃশ্যমান focus এবং pointer/touch-এর জন্য যথেষ্ট hit area।
 - Contact form: name, email, message; required/email validation এবং status feedback। Submit করলে default email app-এ draft খুলবে; website message store করবে না।
 - Certificate preview: keyboard-operable button ও modal dialog; close control স্পষ্ট।
