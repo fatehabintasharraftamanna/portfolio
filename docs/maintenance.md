@@ -12,7 +12,7 @@
 
 ## Current implementation notes
 
-- Main portfolio content is in `Fateha Binta Sharraf Tamanna (1).html`.
+- Main portfolio content is in `frontend.html`.
 - Certificate images are local WebP assets in `assets/certificates/` and load lazily.
 - The form opens the visitor's default email application; it does not store messages.
 - The CV is `cv-fateha-binta-sharraf-tamanna.pdf`.

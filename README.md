@@ -115,7 +115,7 @@ Design language-এ dark premium base, purple/green accent, একই spacing �
 
 ```text
 portfolio/
-├── Fateha Binta Sharraf Tamanna (1).html   # মূল portfolio page
+├── frontend.html   # মূল portfolio page
 ├── cv-fateha-binta-sharraf-tamanna.pdf     # ডাউনলোডযোগ্য CV
 ├── assets/
 │   ├── certificates/                       # Certificate preview images
@@ -132,7 +132,7 @@ portfolio/
 ### সরাসরি ফাইল খুলে
 
 1. Repository/folder-টি download বা clone করুন।
-2. `Fateha Binta Sharraf Tamanna (1).html`-এ double-click করুন, অথবা browser-এ খুলুন।
+2. `frontend.html`-এ double-click করুন, অথবা browser-এ খুলুন।
 3. Build command বা package install দরকার নেই।
 
 ### Local HTTP server দিয়ে
@@ -143,7 +143,7 @@ Project folder-এ terminal খুলে Python থাকলে চালান:
 python -m http.server 8000
 ```
 
-এরপর browser-এ `http://localhost:8000/Fateha%20Binta%20Sharraf%20Tamanna%20%281%29.html` খুলুন। Server বন্ধ করতে terminal-এ `Ctrl+C` চাপুন।
+এরপর browser-এ `http://localhost:8000/frontend.html` খুলুন। Server বন্ধ করতে terminal-এ `Ctrl+C` চাপুন।
 
 ## QA ও অ্যাক্সেসিবিলিটি
 
@@ -193,6 +193,6 @@ Public launch-এর আগে আসল browser ও mobile device-এ সব li
 
 ## ওয়েবসাইট খুলুন
 
-[**Portfolio website খুলুন**](http://localhost:8765/Fateha%20Binta%20Sharraf%20Tamanna%20%281%29.html)
+[**Portfolio website খুলুন**](http://localhost:8765/frontend.html)
 
 এই preview link-টি এই কম্পিউটারের local server-এ চলে; server চালু থাকলে একই কম্পিউটারে ক্লিক করে portfolio দেখা যাবে। এটি public internet link নয়। যেকোনো device থেকে খোলার মতো স্থায়ী link পেতে site-টি Vercel বা অন্য hosting-এ deploy করে উপরের link-টি production URL দিয়ে প্রতিস্থাপন করতে হবে।
