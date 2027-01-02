@@ -73,6 +73,7 @@ sequenceDiagram
 │   └── styles.css                     # Theme, layout, responsiveness, and motion
 ├── public/
 │   ├── assets/                        # Open Graph image and certificate images
+│   ├── project-demos/                 # Directly viewable project websites/previews
 │   └── cv-fateha-binta-sharraf-tamanna.pdf
 ├── docs/                              # Requirement, scope, SRS, and design documents
 ├── package.json
@@ -107,6 +108,7 @@ The repository includes a GitHub Actions workflow for GitHub Pages and a Vercel 
 - External Google Fonts require an internet connection; local system fonts remain available as fallbacks.
 - Update project descriptions and links in `src/site.html`; keep public image and document paths valid.
 - Keep certificate images compressed and use descriptive alternative text when adding new ones.
+- Set project card `View` links to a live website or a hosted project preview; do not point them to source repositories.
 
 ## Portfolio
 

@@ -60,6 +60,7 @@ h1{text-transform:none;letter-spacing:-.035em}
 /* Project cards fold up from the lower edge, then lift on hover or keyboard focus. */
 #projects{perspective:1400px;perspective-origin:50% 12%}
 .case{position:relative;transform-style:preserve-3d;transform-origin:50% 85%;background:var(--card);border:1px solid #8884;border-radius:var(--radius-feature);padding:clamp(1rem,2.4vw,1.6rem);box-shadow:0 12px 38px #0002;transition:transform .68s cubic-bezier(.2,.8,.2,1),box-shadow .55s,border-color .3s}
+.project-view{margin-top:.45rem;min-width:6rem}
 .js .case.rv{opacity:0;transform:perspective(1200px) rotateX(14deg) translateY(38px) scale(.985)}
 .js .case.rv.in{opacity:1;transform:perspective(1200px) rotateX(0) translateY(0) scale(1)}
 .case:hover,.case:focus-within{border-color:var(--a);box-shadow:0 22px 50px #0004;transform:perspective(1200px) rotateX(-2deg) translateY(-9px)}
