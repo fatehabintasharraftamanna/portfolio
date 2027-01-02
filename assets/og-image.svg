@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101114"/>
+      <stop offset="1" stop-color="#1c1e24"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="960" cy="135" r="370" fill="url(#glow)"/>
+  <circle cx="1040" cy="515" r="8" fill="#22c55e"/>
+  <text x="88" y="112" fill="#22c55e" font-family="Arial,sans-serif" font-size="24" letter-spacing="5">PERSONAL PORTFOLIO</text>
+  <text x="82" y="280" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="70" font-weight="700">Fateha Binta Sharraf</text>
+  <text x="82" y="365" fill="#f5f5f5" font-family="Arial,sans-serif" font-size="70" font-weight="700">Tamanna</text>
+  <text x="88" y="445" fill="#a3a3a3" font-family="Arial,sans-serif" font-size="28">Projects · Research · AI and Machine Learning</text>
+  <rect x="88" y="510" width="76" height="6" rx="3" fill="#8b5cf6"/>
+  <rect x="176" y="510" width="42" height="6" rx="3" fill="#22c55e"/>
+</svg>
